@@ -14,7 +14,9 @@
 #' @examples
 #'
 #'
-fit.cluster <- function(data, cluster_method = c("hierarchical", "kmeans", "spectral"), ...) {
+fit.cluster <- function(data,
+                        cluster_method = c("hierarchical", "kmeans", "spectral"),
+                        ...) {
   cluster_method <- match.arg(cluster_method)
   arguments <- list(...)
   fit <- switch(
