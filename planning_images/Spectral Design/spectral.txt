@@ -1,0 +1,1 @@
+Contains images related to design of the spectral clustering implementation
