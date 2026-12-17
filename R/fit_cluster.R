@@ -8,7 +8,7 @@
 #' @param ...
 #'
 #' @returns object of type, based on the method used for clustering
-#' @importFrom dplyr "hclust"
+#' @importFrom
 #' @export
 #'
 #' @examples
@@ -29,5 +29,5 @@ fit.cluster <- function(data,
   class(fit) <- c(paste0("cluster_", cluster_method), class(fit))
   return(fit)
 }
-fit <- fit.cluster(mtcars)
+fit <- fit.cluster(mtcars, hclust_method = "average")
 attributes(fit)
